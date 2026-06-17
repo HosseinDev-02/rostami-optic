@@ -1,0 +1,708 @@
+@import url("./product.css");
+
+/* Start Codding Product Detail */
+
+.product-info {
+    margin-top: 24px;
+    display: block;
+}
+
+.product-info__wrapper,
+.product-info__basket {
+    background-color: white;
+    box-shadow: 0 0 4px 1px rgba(0, 0, 0, 5%);
+    padding: 16px;
+    border-radius: 12px;
+}
+
+.product-info__wrapper {
+    grid-column: 8 / 1;
+    display: flex;
+    gap: 16px;
+    flex-direction: column;
+    margin-bottom: 24px;
+}
+
+/* Product Image Slider Swiper */
+
+.swiper {
+    width: 100%;
+    height: 100%;
+}
+
+.swiper-slide {
+    text-align: center;
+    font-size: 18px;
+    background: #444;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.swiper-slide img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+        aspect-ratio: 1 / 1;
+}
+.swiper {
+    width: 100%;
+    height: 100%;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.swiper-slide {
+    background-size: cover;
+    background-position: center;
+}
+
+.mainSwiper {
+    height: 300px;
+    width: 100%;
+}
+
+.thumbsSwiper {
+    height: 20%;
+    box-sizing: border-box;
+    padding: 10px 0;
+}
+
+.thumbsSwiper .swiper-slide {
+    width: 25%;
+    height: 100%;
+    opacity: 0.4;
+}
+
+.mainSwiper .swiper-slide,
+.thumbsSwiper .swiper-slide {
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.thumbsSwiper .swiper-slide-thumb-active {
+    opacity: 1;
+}
+
+.swiper-slide img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.product-image__wrapper {
+    max-width: 300px;
+    width: 100%;
+    /* border: 1px solid black; */
+    padding: 16px;
+    margin-inline: auto;
+    box-sizing: content-box;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.product-image__slider {
+    height: 300px;
+    border: 1px solid var(--color-border);
+}
+
+.product-image__slider img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.product-images {
+    display: flex;
+    gap: 8px;
+    padding-top: 16px;
+    justify-content: space-between;
+}
+
+.mainSwiper .swiper-button-next,
+.mainSwiper .swiper-button-prev {
+    width: 32px;
+    height: 32px;
+    display: block;
+}
+
+.product-slider__image {
+    width: 80px;
+    height: 80px;
+}
+
+.product-slider__image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.product-info__content {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    gap: 32px;
+}
+
+.product__description {
+    font-size: 18px;
+    font-family: "Vazir Medium";
+    font-weight: 500;
+}
+
+.product-action {
+    display: flex;
+    align-items: end;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.color-selection {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    align-items: start;
+}
+
+.color-selection__title {
+    font-size: 15px;
+    font-family: "Vazir Medium";
+}
+
+.product-colors {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.product__color {
+    width: 24px;
+    height: 24px;
+    display: inline-block;
+    /* border: 1px solid black; */
+    border-radius: 100%;
+    cursor: pointer;
+}
+
+.product-colors .product__color:nth-child(1) {
+    background-color: #f5c1c1;
+}
+
+.product-colors .product__color:nth-child(2) {
+    background-color: #c1c1f5;
+}
+
+.product-colors .product__color:nth-child(3) {
+    background-color: #c1f5c1;
+}
+
+.product-colors .product__color:nth-child(4) {
+    background-color: #f5f5c1;
+}
+
+.product-colors .product__color:nth-child(5) {
+    background-color: #c1c1c1;
+}
+
+.product-rate__wrapper {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.product-rate__icons {
+    display: flex;
+    flex-direction: row-reverse;
+    align-items: center;
+    gap: 4px;
+}
+
+.product-rate__icon {
+    width: 16px;
+    height: 16px;
+    color: transparent;
+    stroke-width: 1px;
+    stroke: black;
+}
+
+.product-rate__icon--fill {
+    color: #fdd835;
+    stroke: #fdd835;
+}
+
+.product-rate__value {
+    font-size: 14px;
+    line-height: 15px;
+}
+
+/* Product Basket */
+
+.product-info__basket {
+    grid-column: 13 / 8;
+}
+
+.product-info__price {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 16px;
+    align-items: center;
+}
+.product-price__label {
+    font-size: 16px;
+    font-family: "Vazir Bold";
+}
+.product-info__basket .product-price__wrapper {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+.product-price__value {
+    font-family: "Vazir Bold";
+    /* color: var(--color-caption); */
+}
+.product-info__basket .product-discount__value {
+    font-family: "Vazir Medium";
+    color: var(--color-caption);
+    text-decoration: line-through;
+}
+
+/* Product Main */
+
+.product-main {
+    /* margin-top: 48px; */
+}
+.product-main__menu {
+}
+.product-main__title,
+.product-description__title {
+    position: relative;
+    font-size: 18px;
+    font-family: "Vazir Medium";
+    font-weight: 500;
+    padding-right: 32px;
+    margin-bottom: 20px;
+    margin-top: 48px;
+}
+
+.product-main__title::after,
+.product-main__title::before {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    margin-block: auto;
+    border-radius: 100%;
+    background-color: var(--color-primary);
+    content: "";
+}
+
+.product-main__title::after {
+    right: 2px;
+    width: 10px;
+    height: 10px;
+}
+
+.product-main__title::before {
+    right: 14px;
+    width: 14px;
+    height: 14px;
+}
+
+.main-menu__list {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 0 4px 1px rgba(0, 0, 0, 5%);
+    height: 44px;
+    overflow-x: auto;
+}
+.main-menu__item {
+    height: 100%;
+    flex-shrink: 0;
+}
+.main-menu__link {
+    border-radius: 8px;
+    background-color: white;
+    font-size: 15px;
+    font-family: "Vazir Medium";
+    padding-inline: 12px;
+    /* padding-block: 8px; */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+}
+.main-menu__link--active {
+    background-color: var(--color-primary);
+    color: white;
+}
+
+.product-information__content,
+.product-description__content {
+    background-color: var(--color-border);
+    padding: 16px;
+    border-radius: 8px;
+    margin-top: 8px;
+}
+.size-information,
+.frame-information,
+.color-information,
+.general-information {
+    display: none;
+    text-align: center;
+}
+.size-information__title,
+.frame-information__title,
+.color-information__title,
+.general-information__title {
+    font-size: 16px;
+    font-family: "Vazir Medium";
+    margin-bottom: 16px;
+    display: inline-block;
+}
+.size-information__list,
+.frame-information__list,
+.color-information__list,
+.general-information__list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    font-size: 15px;
+}
+.size-information__item,
+.frame-information__item,
+.color-information__item,
+.general-information__item {
+    display: flex;
+    /* grid-template-columns: repeat(8, 1fr); */
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+.size-information__label,
+.frame-information__label,
+.color-information__label,
+.general-information__label {
+    font-size: 15px;
+    font-family: "Vazir Medium";
+}
+.size-information__value,
+.frame-information__value,
+.color-information__value,
+.general-information__value {
+    grid-column: 2 / 9;
+}
+
+.frame-information {
+    /* display: block; */
+}
+.frame-information__title {
+}
+.frame-information__list {
+}
+.frame-information__item {
+}
+.frame-information__label {
+}
+.frame-information__value {
+}
+
+.color-information {
+    /* display: block; */
+}
+.color-information__title {
+}
+.color-information__list {
+}
+.color-information__item {
+}
+.color-information__label {
+}
+.color-information__value {
+}
+
+.general-information {
+    /* display: block; */
+}
+.general-information__title {
+}
+.general-information__list {
+}
+.general-information__item {
+}
+.general-information__label {
+}
+.general-information__value {
+}
+
+.information--active {
+    display: block;
+}
+
+.product-description {
+    /* margin-top: 48px; */
+}
+.product-information__title {
+}
+.product-description__content {
+    color: var(--color-caption);
+    font-size: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+.description-item {
+}
+.product__title,
+.description-item__title {
+    font-family: "Vazir Bold";
+    margin-bottom: 20px;
+    text-align: center;
+}
+.product-description__text {
+    text-align: center;
+}
+
+.product-features {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    align-items: center;
+    justify-content: center;
+}
+.product-feature {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    flex-direction: column;
+}
+.product-features .product-feature > .product-feature__title + span {
+    display: none;
+}
+.product-feature__icon {
+    width: 16px;
+    height: 16px;
+    display: none;
+}
+.product-feature__title {
+    color: black;
+    text-align: center;
+}
+.product-feature__value {
+}
+
+/* Product Comments */
+
+.comments {
+}
+.comments-header {
+}
+.comments-header__title {
+}
+.comments-content {
+    display: block;
+}
+.comments-list__wrapper,
+.comments-form__wrapper {
+    background-color: white;
+    box-shadow: 0 0 4px 1px rgba(0, 0, 0, 5%);
+    padding: 16px;
+    border-radius: 8px;
+}
+.comments-list__wrapper {
+    grid-column: 9 / 1;
+    margin-bottom: 24px;
+}
+
+.comments-list__wrapper .comment:last-child {
+    margin-bottom: 0px;
+}
+
+.comment {
+    border: 1px solid var(--color-border);
+    border-radius: 12px;
+    margin-bottom: 16px;
+    overflow: hidden;
+}
+.comment__content {
+    background-color: white;
+    box-shadow: 0 0 4px 1px rgba(0, 0, 0, 5%);
+    border-radius: 12px 12px 0px 0px;
+    /* border: 1px solid; */
+    /* border-bottom: 1px solid #c8c8c8; */
+}
+.comment__content,
+.comment__answer {
+    padding: 16px;
+}
+.comment-header {
+}
+.comment-header--top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 15px;
+    flex-wrap: wrap;
+}
+.comment-username {
+    font-family: "Vazir Medium";
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+.comment-username__title {
+}
+.comment-username__role {
+    color: var(--color-caption);
+    font-size: 15px;
+}
+.comment__date {
+    color: var(--color-caption);
+}
+.comment-rate {
+    margin-top: 8px;
+    display: inline-flex;
+    flex-direction: row-reverse;
+    align-items: center;
+    gap: 2px;
+}
+.comment-rate__icon {
+    width: 14px;
+    height: 14px;
+    color: transparent;
+    stroke-width: 1px;
+    stroke: black;
+}
+.comment-rate__icon--fill {
+    color: #fdd835;
+    stroke: #fdd835;
+}
+.comment-body {
+    margin-top: 16px;
+}
+.comment__text {
+}
+.comment-footer {
+    margin-top: 16px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+.comment-like__btn:hover {
+    color: #16a34a;
+}
+.comment-like__btn,
+.comment-dislike__btn {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    border: none;
+    outline: none;
+    cursor: pointer;
+    transition: color 200ms ease-in;
+    background-color: transparent;
+}
+.comment-like__icon,
+.comment-dislike__icon {
+    width: 18px;
+    height: 18px;
+}
+.comment-like__value,
+.comment-dislike__value {
+    font-size: 14px;
+    font-family: "Vazir Medium";
+}
+.comment-dislike__btn {
+}
+.comment-dislike__btn:hover {
+    color: var(--color-error);
+}
+.comment-dislike__icon {
+}
+.comment-dislike__value {
+}
+
+.comment-answer__wrapper {
+    /* padding: 16px; */
+}
+
+.comment-answer__wrapper .comment__answer:last-child {
+    border-radius: 0px 0px 12px 12px;
+    border-bottom: none;
+}
+
+.comment__answer {
+    background-color: var(--color-border);
+    border-bottom: 1px solid #c8c8c8;
+    border-top: 1px solid #c8c8c8;
+
+}
+
+.comments-form__wrapper {
+    grid-column: 13 / 9;
+}
+.comments-form__title {
+    font-size: 18px;
+    font-family: "Vazir Bold";
+    margin-bottom: 16px;
+}
+.comments-form {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+.comments-form__group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+.comments-from__label {
+    font-size: 15px;
+    font-family: "Vazir Medium";
+    color: var(--color-caption);
+}
+.comments-form__input {
+    outline: none;
+    border: 1px solid var(--color-border);
+    height: 44px;
+    padding-inline: 8px;
+    border-radius: 8px;
+    font-family: "Vazir Regular";
+    color: black;
+}
+.comments-form__btn {
+    border: none;
+    outline: none;
+}
+
+.comments-form .comments-form__group textarea {
+    height: 200px;
+    padding-block: 8px;
+}
+
+/* Popular Products Slider */
+
+.popular-products {
+    margin-top: 48px;
+}
+.popular-products__content {
+}
+
+.discountedSwiper {
+    margin-top: 32px;
+}
+
+.discountedSwiper .swiper-slide {
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+
+/* Finish Codding Product Detail */

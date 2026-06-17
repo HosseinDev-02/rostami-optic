@@ -1,0 +1,271 @@
+@import url("./product.css");
+
+/* Start Codding Main */
+
+/* Start Codding Slider */
+
+.banners {
+    width: 100%;
+    overflow: hidden;
+    border-radius: 12px;
+}
+
+.banners .mySwiper2 .swiper-wrapper {
+    /* overflow: hidden; */
+}
+
+.banners .mySwiper2 .swiper-slide {
+    height: 200px;
+    border-radius: 12px;
+    overflow: hidden;
+    width: 100%;
+}
+
+.banner {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    /* border-radius: 12px; */
+    overflow: hidden;
+    height: 100%;
+    aspect-ratio: 3119 / 1054;
+    width: 100%;
+}
+
+/* .banners-slider {
+    position: relative;
+
+} */
+
+/* .banner-slide {
+    position: absolute;
+    top: 0;
+    left: calc(100% + 20px);
+    width: 100%;
+    height: 100%;
+    transition: all 0.6s ease-in-out;
+    z-index: 30;
+    overflow: hidden;
+    /* transform: translateX(20px); */
+/* } */
+
+/* حالتی که اسلاید فعال است و در وسط قرار دارد */
+/* .banner-slide.banner-slide--active {
+    left: 0;
+    z-index: 40;
+} */
+
+/* برای اینکه اسلاید قبلی به سمت چپ برود */
+/* .banner-slide.slide-out-left {
+    left: calc(-100% - 20px);
+    z-index: 30;
+} */
+
+/* .banner {
+    display: flex;
+    align-items: center;
+    justify-content: center; */
+/* border-radius: 24px; */
+/* overflow: hidden;
+    height: 100%;
+} */
+
+.banner__img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+/* Start Codding Slider */
+
+/* Start Codding Categories */
+
+.categories {
+    padding-top: 48px;
+}
+
+.categories-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.category-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    /* font-size: 15px; */
+    font-family: "Vazir Medium";
+}
+
+.category-item:hover .category-item__img {
+    /* opacity: 0.5; */
+    transform: scale(1.07);
+    box-shadow: 0 0 4px 1px rgba(0, 0, 0, 10%);
+}
+
+.category-item:hover .category-item__image-wrapper {
+    border-color: var(--bg-app);
+}
+
+.category-item:hover .category-item__caption {
+    color: var(--color-primary);
+}
+
+.category-item__image-wrapper {
+    border-radius: 100%;
+    padding: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid var(--bg-btn-primary);
+    transition: all 200ms ease-in;
+    box-sizing: border-box;
+}
+
+.category-item__img {
+    width: 80px;
+    height: 80px;
+    object-fit: cover;
+    border-radius: 100%;
+    /* padding: 8px; */
+    box-shadow: 0 0 4px 1px rgba(0, 0, 0, 5%);
+    transition: all 200ms ease-in;
+}
+
+.category-item__caption {
+    transition: color 200ms ease-in;
+}
+
+/* Finish Codding Categories */
+
+/* Start Codding Latest Products */
+
+.latest-products {
+    padding-top: 48px;
+}
+
+.latest-products__wrapper {
+}
+
+.latest-products__content {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+    margin-top: 32px;
+}
+
+.latest-products__link {
+    color: var(--color-primary);
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+    margin-top: 32px;
+    transition: color 200ms ease-in;
+}
+
+.latest-products__link:hover {
+    color: black;
+}
+
+.latest-products__link span {
+    font-size: 15px;
+    font-family: "Vazir Medium";
+}
+
+.latest-products__link svg {
+    width: 20px;
+    height: 20px;
+}
+
+/* Finish Codding Latest Products */
+
+/* Start Codding Popular Categories */
+
+/* Finish Codding Popular Categories */
+
+.popular-categories {
+    padding-top: 48px;
+    display: none;
+}
+
+.popular-categories__wrapper {
+}
+
+.popular-categories__content {
+    display: grid;
+    gap: 16px;
+    grid-template-rows: repeat(3, 1fr);
+}
+
+.popular-categories__item {
+    border-radius: 12px;
+    overflow: hidden;
+    display: block;
+    position: relative;
+    height: 160px;
+}
+
+.popular-categories__item:hover img {
+    transform: scale(1.04);
+}
+
+.popular-categories__item::after {
+    display: block;
+    width: 4px;
+    height: 4px;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 15%);
+    position: absolute;
+    content: "";
+    margin: auto;
+    transition: all 200ms ease-in;
+    opacity: 0;
+    visibility: hidden;
+}
+
+.popular-categories__item:hover::after {
+    opacity: 1;
+    visibility: visible;
+    /* inset: 0; */
+    width: 100%;
+    height: 100%;
+}
+
+.popular-categories__item {
+    grid-column: 1;
+}
+
+.popular-categories__item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 300ms ease-in;
+}
+
+/* Most Offer Products */
+
+/* Popular Products Slider */
+
+.popular-products {
+    margin-top: 48px;
+}
+.popular-products__content {
+}
+
+.mySwiper3 {
+    margin-top: 32px;
+}
+
+.mySwiper3 .swiper-slide {
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+/* Finish Codding Main */

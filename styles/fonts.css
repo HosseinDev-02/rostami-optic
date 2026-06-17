@@ -1,0 +1,37 @@
+/* Add Vazir Fonts To Project */
+@font-face {
+    font-family: 'Vazir Regular';
+    src: url('../assets/fonts/Vazir/Vazir-Regular-FD.woff2') format('woff2');
+}
+@font-face {
+    font-family: 'Vazir Medium';
+    src: url('../assets/fonts/Vazir/Vazir-Medium-FD.woff2') format('woff2');
+}
+@font-face {
+    font-family: 'Vazir Bold';
+    src: url('../assets/fonts/Vazir/Vazir-Bold-FD.woff2') format('woff2');
+}
+@font-face {
+    font-family: 'Vazir Black';
+    src: url('../assets/fonts/Vazir/Vazir-Black-FD.woff2') format('woff2');
+}
+@font-face {
+    font-family: 'Vazir Light';
+    src: url('../assets/fonts/Vazir/Vazir-Light-FD.woff2') format('woff2');
+}
+@font-face {
+    font-family: 'Vazir Thin';
+    src: url('../assets/fonts/Vazir/Vazir-Thin-FD.woff2') format('woff2');
+}
+
+/* Add Aquire Fonts To Project */
+
+@font-face {
+    font-family: 'Aquire Regular';
+    src: url('../assets/fonts/Aquire/Aquire-Regular.otf') format('opentype');
+}
+
+@font-face {
+    font-family: 'Aquire Bold';
+    src: url('../assets/fonts/Aquire/Aquire-Bold.otf') format('opentype');
+}

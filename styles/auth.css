@@ -1,0 +1,122 @@
+.main {
+    padding: 0 !important;
+}
+.verification-code__modal {
+    display: flex;
+    flex-direction: column;
+    font-family: "Vazir Medium";
+    color: white;
+    align-items: center;
+    gap: 8px;
+    color: white;
+    position: fixed;
+    right: 12px;
+    top: 12px;
+    background-color: var(--color-primary);
+    border-radius: 8px 8px 4px 4px;
+    max-width: 300px;
+    width: 100%;
+    padding: 12px;
+    opacity: 1;
+    visibility: visible;
+    transition: all 200ms ease-in;
+}
+.verification-code__modal--hidden {
+    opacity: 0;
+    visibility: hidden;
+}
+.verification-code__label {
+}
+.verification-code__value {
+    font-size: 18px;
+    display: inline-block;
+    height: 28px;
+}
+.auth-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-block: 120px;
+}
+.auth-content {
+    max-width: 450px;
+    width: 100%;
+    box-shadow: 0 0 4px 1px rgba(0, 0, 0, 5%);
+    padding: 20px;
+    border-radius: 8px;
+    background-color: white;
+}
+.auth__title {
+    font-size: 20px;
+    font-family: "Vazir Bold";
+    text-align: center;
+    margin-bottom: 20px;
+}
+.auth__caption {
+    font-size: 15px;
+    font-family: "Vazir Medium";
+    margin-bottom: 12px;
+    display: block;
+    text-align: center;
+}
+.auth-code__wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    direction: ltr;
+}
+
+.auth-code__input {
+    width: 32px;
+    height: 32px;
+    border-radius: 4px;
+    outline: none;
+    border: 1px solid var(--color-border);
+    text-align: center;
+    font-family: "Vazir Medium";
+    transition: all 200ms ease-in;
+}
+.auth-code__input:focus {
+    border-color: var(--color-primary);
+    box-shadow: 0 0 4px 1px rgba(15, 118, 110, 20%);
+}
+.auth-code--error {
+    font-size: 13px;
+    font-family: "Vazir Medium";
+    color: var(--color-error);
+    display: none;
+}
+.auth-btn {
+    width: 100%;
+    margin-top: 20px;
+}
+
+.progress {
+    position: absolute;
+    bottom: 0px;
+    left: 0px;
+    right: 0px;
+    height: 8px;
+    border-radius: 8px;
+    background-color: black;
+    overflow: hidden;
+}
+.progress-fill {
+    background-color: var(--color-caption);
+    height: 100%;
+    width: 0%;
+    /* transition: width 5s ease-in; */
+    animation: fillProgress 10s linear forwards;
+}
+
+
+@keyframes fillProgress {
+    from {
+        width: 0;
+    }
+
+    to {
+        width: 100%;
+    }
+}

@@ -1,0 +1,186 @@
+@import url("./product.css");
+
+.basket-wrapper {
+    display: block;
+    gap: 16px;
+    margin-top: 24px;
+    align-items: start;
+}
+.basket-items__list {
+    grid-column: 1 / 10;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    margin-bottom: 16px;
+}
+.basket-items__list .item:not(:last-child) {
+    padding-bottom: 16px;
+    border-bottom: 1px solid var(--color-border);
+}
+.basket-items__list,
+.basket-checkout__wrapper {
+    background-color: white;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 0 4px 1px rgba(0, 0, 0, 5%);
+}
+
+.basket-items__list .item {
+}
+.basket-items__list .item-content {
+    display: flex;
+    gap: 24px;
+        flex-direction: column;
+    align-items: center;
+
+    /* align-items: start; */
+}
+.basket-items__list .item-image__wrapper {
+    width: 160px;
+    height: 140px;
+    flex-shrink: 0;
+    border-radius: 12px;
+    overflow: hidden;
+}
+.basket-items__list .item__image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.basket-items__list .item-content--left {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    gap: 20px;
+}
+.basket-items__list .item__description {
+    max-width: 360px;
+    width: 100%;
+    transition: color 200ms ease-in;
+}
+.basket-items__list .item__description:hover {
+    color: var(--color-primary);
+}
+.basket-items__list .item-content--bottom {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    /* gap: 48px; */
+}
+.basket-items__list .item-delete__btn {
+    color: var(--color-error);
+    cursor: pointer;
+}
+.basket-items__list .item-delete__btn svg {
+    width: 20px;
+    height: 20px;
+}
+.basket-items__list .item-count__wrapper {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    height: 24px;
+}
+.basket-items__list .item-plus__btn {
+    color: var(--color-success);
+}
+.basket-items__list .item-plus__btn,
+.basket-items__list .item-minus__btn {
+    outline: none;
+    border: 1px solid var(--color-border);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-inline: 4px;
+    font-size: 18px;
+    height: 100%;
+    border-radius: 4px;
+    cursor: pointer;
+}
+.plus-icon {
+}
+.plus-icon,
+.minus-icon {
+    width: 16px;
+    height: 16px;
+}
+.basket-items__list .item-minus__btn {
+    color: var(--color-error);
+}
+.minus-icon {
+}
+
+.basket-items__list .item-price__wrapper {
+}
+.basket-items__list .discounted-price {
+}
+.basket-items__list .discounted-price,
+.basket-items__list .item-price {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+.basket-items__list .item-discounted__value,
+.basket-items__list .item-price__value {
+    font-family: "Vazir Medium";
+}
+.basket-items__list .item-discounted__label,
+.basket-items__list .item-price__label {
+    color: var(--color-caption);
+    font-size: 15px;
+}
+.basket-items__list .item-price__label {
+}
+.basket-items__list .item-price__value {
+}
+.basket-items__list .item-price {
+    text-decoration: line-through;
+    color: var(--color-caption);
+}
+.basket-checkout__wrapper {
+    grid-column: 10 / 13;
+    font-size: 15px;
+}
+.total-price {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+    font-family: "Vazir Medium";
+    margin-bottom: 8px;
+}
+.total-price__label {
+}
+.total-price__value {
+    color: var(--color-caption);
+}
+.basket-price {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+    font-family: "Vazir Medium";
+}
+.basket-price__label {
+}
+.basket-price__value {
+    color: var(--color-caption);
+}
+.basket-checkout__btn {
+    margin-top: 20px;
+}
+
+.popular-products {
+    margin-top: 48px;
+}
+.popular-products__content {
+}
+
+.discountedSwiper {
+    margin-top: 32px;
+}
+
+.discountedSwiper .swiper-slide {
+    border-radius: 12px;
+    overflow: hidden;
+}

@@ -1,0 +1,16 @@
+export const filterLabels = {
+    "ray-ban": "ریبن",
+    oakley: "اوکلی",
+    "tom-ford": "تام فورد",
+    gucci: "گوچی",
+    "prescription-glasses": "عینک طبی",
+    "sun-glasses": "عینک آفتابی",
+    "computer-glasses": "عینک کامپیوتر",
+    aluminum: "آلومینیومی",
+    propionate: "پروپیونات",
+    titanium: "تیتانیومی",
+    beryllium: "بریلیومی",
+    gray: "طوسی",
+    "dark-green": "سبز تیره",
+    gold: "طلایی",
+};

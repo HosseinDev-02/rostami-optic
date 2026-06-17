@@ -1,0 +1,162 @@
+/* Utils */
+
+.secondary-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    transition: opacity 200ms ease-in;
+    background-color: var(--bg-secondary-btn);
+    height: 44px;
+    padding-inline: 16px;
+    border-radius: 8px;
+    transition: all 200ms ease-in;
+        cursor: pointer;
+    outline: none;
+    border: none;
+}
+
+.primary-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+    height: 44px;
+    padding-inline: 16px;
+    border-radius: 12px;
+    transition: opacity 200ms ease-in;
+    background-color: var(--bg-btn-primary);
+    color: white;
+    font-family: "Vazir Medium";
+    font-size: 14px;
+    cursor: pointer;
+    outline: none;
+    border: none;
+}
+
+.primary-btn:hover,
+.secondary-btn:hover {
+    opacity: 0.8;
+}
+
+.my-input {
+    outline: none;
+    border: 1px solid var(--color-border);
+    height: 44px;
+    padding-inline: 8px;
+    border-radius: 12px;
+    font-family: "Vazir Regular";
+    color: black;
+    transition: all 200ms ease-in;
+}
+
+.my-input:focus {
+    border-color: var(--color-primary);
+    box-shadow: 0 0 4px 1px rgba(15, 118, 110, 20%);
+}
+
+.line-clamp-2 {
+    -webkit-line-clamp: 2;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+}
+
+.line-clamp-1 {
+    -webkit-line-clamp: 1;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+}
+
+.divide-y > * + * {
+    border-top: 1px solid var(--color-border);
+}
+
+.divide-x > * + * {
+    border-left: 1px solid var(--color-border);
+}
+
+/* Section Header */
+
+.section-header {
+    text-align: center;
+    padding-block: 16px;
+    background-image: linear-gradient(
+        to left,
+        var(--bg-app),
+        var(--color-border),
+        var(--color-border),
+        var(--bg-app)
+    );
+}
+
+.section-header__title {
+    font-size: 20px;
+    font-family: "Vazir Bold";
+}
+
+/* Products Slider */
+
+.slider {
+    padding-top: 48px;
+    overflow: hidden;
+}
+
+.slider__wrapper {
+}
+
+.slider__content {
+    display: flex;
+    gap: 16px;
+    margin-top: 32px;
+    transition: transform 500ms ease;
+    will-change: transform;
+    flex-direction: row-reverse;
+}
+
+.slider__content .product-card {
+    flex-shrink: 0;
+    flex: 0 0 calc((100% - 48px) / 4);
+}
+
+/* Breadcrumb */
+
+.breadcrumb {
+    height: 48px;
+    width: 100%;
+    background-color: white;
+    border-radius: 8px;
+    padding-inline: 12px;
+    box-shadow: 0 0 4px 1px rgba(0, 0, 0, 5%);
+}
+
+.breadcrumb-list {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    height: 100%;
+}
+
+.breadcrumb-list__item {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.breadcrumb-list__icon {
+    width: 16px;
+    height: 16px;
+    transform: rotate(90deg);
+}
+
+.breadcrumb-list__link {
+    font-size: 15px;
+    font-family: "Vazir Medium";
+}
+
+.breadcrumb-list .breadcrumb-list__item:last-child .breadcrumb-list__link {
+    color: var(--color-primary);
+}

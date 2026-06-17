@@ -1,0 +1,199 @@
+/* Start Codding Footer */
+
+.footer {
+    background-color: white;
+    box-shadow: 0 0 4px 1px rgba(0, 0, 0, 5%);
+}
+
+.footer-wrapper {
+    display: flex;
+    padding-block: 40px;
+    gap: 40px;
+    justify-content: start;
+    flex-wrap: wrap;
+}
+
+/* Right Side */
+
+.footer-wrapper--right {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    gap: 24px;
+}
+
+.footer-logo .logo {
+    display: flex !important;
+}
+
+.footer-wrapper--right__description {
+    color: var(--color-caption);
+    font-family: 'Vazir Medium';
+}
+
+/* Middle */
+
+.footer-wrapper--middle {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    gap: 24px;
+    flex-shrink: 0;
+    max-width: 120px;
+    width: 100%;
+}
+
+.footer__title {
+    height: 42px;
+    font-size: 18px;
+    font-family: 'Vazir Medium';
+}
+
+.footer-menu {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    font-family: 'Vazir Medium';
+    color: var(--color-caption);
+}
+
+.footer-menu__item {}
+
+.footer-menu__link {
+    position: relative;
+    padding-right: 12px;
+    transition: all 200ms ease-in;
+}
+
+.footer-menu__link:hover {
+    color: var(--color-primary);
+    padding-right: 20px;
+}
+
+.footer-menu__link::after {
+    position: absolute;
+    right: 0;
+    top: 0;
+    bottom: 0;
+    margin-block: auto;
+    content: "";
+    background-color: var(--color-caption);
+    display: inline-block;
+    width: 4px;
+    height: 4px;
+    border-radius: 4px;
+    transition: all 200ms ease-in;
+}
+
+.footer-menu__link:hover::after {
+    background-color: var(--color-primary);
+    width: 12px;
+}
+
+/* Left Side */
+
+.footer-wrapper--left {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    gap: 24px;
+    max-width: 320px;
+}
+
+.footer-contactus {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    align-items: start;
+}
+
+.footer-phone__info {
+    display: flex;
+    align-items: start;
+    gap: 8px;
+    font-family: "Vazir Medium";
+    color: var(--color-caption);
+}
+
+.footer-phone__label {
+    font-size: 15px;
+    flex-shrink: 0;
+    color: var(--color-caption);
+    font-family: "Vazir Medium";
+}
+
+.footer-phone__text {
+    direction: ltr;
+    text-align: right;
+}
+
+.footer-address__info {}
+
+.footer-address__label {
+    font-size: 15px;
+    flex-shrink: 0;
+    color: var(--color-caption);
+    font-family: "Vazir Medium";
+}
+
+.footer-address__caption {
+    margin-top: 8px;
+}
+
+.footer-media {
+    width: 100%;
+}
+
+.footer-media__wrapper {
+    display: flex;
+    align-items: start;
+    justify-content: space-between;
+    flex-direction: column;
+    width: 100%;
+    margin-top: 8px;
+    gap: 8px;
+}
+
+.footer-social__label {
+    font-size: 15px;
+    flex-shrink: 0;
+    color: var(--color-caption);
+    font-family: "Vazir Medium";
+}
+
+.footer-social__wrapper {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.social-media {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.social-media__icon {
+    width: 28px;
+    height: 28px;
+}
+
+.footer-enamad {
+    /* margin-top: 8px; */
+}
+
+.enamad {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 80px;
+    height: 80px;
+}
+
+.enamad__img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Finish Codding Footer */

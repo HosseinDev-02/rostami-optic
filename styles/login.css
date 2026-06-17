@@ -1,0 +1,98 @@
+.main {
+    padding: 0 !important;
+}
+.login-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-block: 120px;
+}
+.login-content {
+    max-width: 450px;
+    width: 100%;
+    box-shadow: 0 0 4px 1px rgba(0, 0, 0, 5%);
+    padding: 20px;
+    border-radius: 8px;
+    background-color: white;
+}
+.login__title {
+    font-size: 20px;
+    font-family: "Vazir Bold";
+    text-align: center;
+}
+.login-input__wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    gap: 4px;
+    margin-block: 40px;
+}
+.login__input {
+    width: 100%;
+    font-size: 16px;
+}
+.login__input--error {
+    font-size: 13px;
+    font-family: "Vazir Medium";
+    color: var(--color-error);
+    display: none;
+}
+.login-permissions {
+    display: flex;
+    align-items: start;
+    gap: 8px;
+    margin-bottom: 20px;
+}
+.permissions__input-label {
+    cursor: pointer;
+    position: relative;
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
+    display: block;
+}
+.permissions__input-label .permissions__input:checked ~ .custom-checkbox svg {
+    opacity: 1;
+}
+.permissions__input-label .permissions__input:checked ~ .custom-checkbox {
+    border-color: var(--color-success);
+}
+.permissions__input {
+    position: absolute;
+    height: 0;
+    width: 0;
+    opacity: 0;
+}
+.custom-checkbox {
+    width: 18px;
+    height: 18px;
+    border: 1px solid var(--color-border);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 4px;
+    /* transition: border-color 200ms ease-in; */
+}
+
+.custom-checkbox svg {
+    width: 14px;
+    height: 14px;
+    opacity: 0;
+    color: var(--color-success);
+    transition: opacity 200ms ease-in;
+}
+.login-permissions__text {
+    color: var(--color-caption);
+    font-family: "Vazir Medium";
+    line-height: 18px;
+    display: inline;
+}
+.login-submit__btn {
+    width: 100%;
+}
+
+.login-submit__btn:disabled {
+    pointer-events: none;
+}
+

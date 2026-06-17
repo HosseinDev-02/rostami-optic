@@ -1,0 +1,1131 @@
+<!doctype html>
+<html dir="rtl" lang="fa">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <link
+            rel="stylesheet"
+            href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css"
+        />
+        <link rel="stylesheet" href="./styles/app.css" />
+        <link rel="stylesheet" href="./styles/product-detail.css" />
+        <link rel="stylesheet" href="./styles/responsive.css" />
+        <title>Rostami Opitc</title>
+    </head>
+    <body>
+        <!-- Icons -->
+        <svg class="icons">
+            <symbol
+                id="profile"
+                viewBox="0 0 24 24"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+            >
+                <path
+                    d="M12.1596 11.62C12.1296 11.62 12.1096 11.62 12.0796 11.62C12.0296 11.61 11.9596 11.61 11.8996 11.62C8.99963 11.53 6.80963 9.25 6.80963 6.44C6.80963 3.58 9.13963 1.25 11.9996 1.25C14.8596 1.25 17.1896 3.58 17.1896 6.44C17.1796 9.25 14.9796 11.53 12.1896 11.62C12.1796 11.62 12.1696 11.62 12.1596 11.62ZM11.9996 2.75C9.96963 2.75 8.30963 4.41 8.30963 6.44C8.30963 8.44 9.86963 10.05 11.8596 10.12C11.9096 10.11 12.0496 10.11 12.1796 10.12C14.1396 10.03 15.6796 8.42 15.6896 6.44C15.6896 4.41 14.0296 2.75 11.9996 2.75Z"
+                    fill="currentColor"
+                />
+                <path
+                    d="M12.1696 22.55C10.2096 22.55 8.23961 22.05 6.74961 21.05C5.35961 20.13 4.59961 18.87 4.59961 17.5C4.59961 16.13 5.35961 14.86 6.74961 13.93C9.74961 11.94 14.6096 11.94 17.5896 13.93C18.9696 14.85 19.7396 16.11 19.7396 17.48C19.7396 18.85 18.9796 20.12 17.5896 21.05C16.0896 22.05 14.1296 22.55 12.1696 22.55ZM7.57961 15.19C6.61961 15.83 6.09961 16.65 6.09961 17.51C6.09961 18.36 6.62961 19.18 7.57961 19.81C10.0696 21.48 14.2696 21.48 16.7596 19.81C17.7196 19.17 18.2396 18.35 18.2396 17.49C18.2396 16.64 17.7096 15.82 16.7596 15.19C14.2696 13.53 10.0696 13.53 7.57961 15.19Z"
+                    fill="currentColor"
+                />
+            </symbol>
+            <symbol
+                id="like"
+                viewBox="0 0 24 24"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+            >
+                <path
+                    d="M16.2799 22.1H12.4799C11.9199 22.1 10.6999 21.93 10.0499 21.28L7.01986 18.94L7.93986 17.75L11.0399 20.15C11.2899 20.39 11.9199 20.59 12.4799 20.59H16.2799C17.1799 20.59 18.1499 19.87 18.3499 19.06L20.7699 11.71C20.9299 11.27 20.8999 10.87 20.6899 10.58C20.4699 10.27 20.0699 10.09 19.5799 10.09H15.5799C15.0599 10.09 14.5799 9.86999 14.2499 9.48999C13.9099 9.09999 13.7599 8.57999 13.8399 8.03999L14.3399 4.82999C14.4599 4.26999 14.0799 3.63999 13.5399 3.45999C13.0499 3.27999 12.4199 3.53999 12.1999 3.85999L8.09986 9.95999L6.85986 9.12999L10.9599 3.02999C11.5899 2.08999 12.9699 1.63999 14.0499 2.04999C15.2999 2.45999 16.0999 3.83999 15.8199 5.11999L15.3299 8.26999C15.3199 8.33999 15.3199 8.43999 15.3899 8.51999C15.4399 8.56999 15.5099 8.59999 15.5899 8.59999H19.5899C20.5699 8.59999 21.4199 9.00999 21.9199 9.71999C22.4099 10.41 22.5099 11.32 22.1899 12.2L19.7999 19.48C19.4299 20.93 17.8899 22.1 16.2799 22.1Z"
+                    fill="currentColor"
+                />
+                <path
+                    d="M5.37988 21H4.37988C2.52988 21 1.62988 20.13 1.62988 18.35V8.55002C1.62988 6.77002 2.52988 5.90002 4.37988 5.90002H5.37988C7.22988 5.90002 8.12988 6.77002 8.12988 8.55002V18.35C8.12988 20.13 7.22988 21 5.37988 21ZM4.37988 7.40002C3.28988 7.40002 3.12988 7.66002 3.12988 8.55002V18.35C3.12988 19.24 3.28988 19.5 4.37988 19.5H5.37988C6.46988 19.5 6.62988 19.24 6.62988 18.35V8.55002C6.62988 7.66002 6.46988 7.40002 5.37988 7.40002H4.37988Z"
+                    fill="currentColor"
+                />
+            </symbol>
+
+            <symbol
+                id="dislike"
+                viewBox="0 0 24 24"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+            >
+                <path
+                    d="M10.8 22.1C10.51 22.1 10.22 22.05 9.95004 21.95C8.70004 21.54 7.90004 20.16 8.18004 18.88L8.67004 15.73C8.68004 15.66 8.68004 15.56 8.61004 15.48C8.56004 15.43 8.49004 15.4 8.41004 15.4H4.41004C3.43004 15.4 2.58004 14.99 2.08004 14.28C1.59004 13.59 1.49004 12.68 1.81004 11.8L4.20004 4.52002C4.57004 3.07002 6.12004 1.90002 7.72004 1.90002H11.52C12.08 1.90002 13.3 2.07002 13.95 2.72002L16.98 5.06002L16.06 6.25002L12.96 3.85002C12.71 3.60002 12.08 3.40002 11.52 3.40002H7.72004C6.82004 3.40002 5.85004 4.12002 5.65004 4.93002L3.23004 12.28C3.07004 12.72 3.10004 13.12 3.31004 13.41C3.53004 13.72 3.93004 13.9 4.42004 13.9H8.42004C8.94004 13.9 9.42004 14.12 9.75004 14.5C10.09 14.89 10.24 15.41 10.16 15.95L9.66004 19.16C9.54004 19.72 9.92004 20.35 10.46 20.53C10.94 20.71 11.58 20.45 11.8 20.13L15.9 14.03L17.14 14.87L13.04 20.97C12.57 21.67 11.68 22.1 10.8 22.1Z"
+                    fill="currentColor"
+                />
+                <path
+                    d="M19.6201 18.1H18.6201C16.7701 18.1 15.8701 17.23 15.8701 15.45V5.65C15.8701 3.87 16.7701 3 18.6201 3H19.6201C21.4701 3 22.3701 3.87 22.3701 5.65V15.45C22.3701 17.23 21.4701 18.1 19.6201 18.1ZM18.6201 4.5C17.5301 4.5 17.3701 4.76 17.3701 5.65V15.45C17.3701 16.34 17.5301 16.6 18.6201 16.6H19.6201C20.7101 16.6 20.8701 16.34 20.8701 15.45V5.65C20.8701 4.76 20.7101 4.5 19.6201 4.5H18.6201Z"
+                    fill="currentColor"
+                />
+            </symbol>
+
+            <symbol
+                viewBox="0 0 24 24"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+                id="login"
+            >
+                <path
+                    d="M11.6801 15.37C11.4901 15.37 11.3001 15.3 11.1501 15.15C10.8601 14.86 10.8601 14.38 11.1501 14.09L13.1801 12.06L11.1501 10.03C10.8601 9.74 10.8601 9.26 11.1501 8.97C11.4401 8.68 11.9201 8.68 12.2101 8.97L14.7701 11.53C15.0601 11.82 15.0601 12.3 14.7701 12.59L12.2101 15.15C12.0701 15.3 11.8701 15.37 11.6801 15.37Z"
+                    fill="currentColor"
+                />
+                <path
+                    d="M14.17 12.81H4C3.59 12.81 3.25 12.47 3.25 12.06C3.25 11.65 3.59 11.31 4 11.31H14.17C14.58 11.31 14.92 11.65 14.92 12.06C14.92 12.47 14.58 12.81 14.17 12.81Z"
+                    fill="currentColor"
+                />
+                <path
+                    d="M12 20.75C11.59 20.75 11.25 20.41 11.25 20C11.25 19.59 11.59 19.25 12 19.25C16.27 19.25 19.25 16.27 19.25 12C19.25 7.73 16.27 4.75 12 4.75C11.59 4.75 11.25 4.41 11.25 4C11.25 3.59 11.59 3.25 12 3.25C17.15 3.25 20.75 6.85 20.75 12C20.75 17.15 17.15 20.75 12 20.75Z"
+                    fill="currentColor"
+                />
+            </symbol>
+
+            <symbol
+                id="chevron-down"
+                viewBox="0 0 24 24"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+            >
+                <path
+                    d="M7 10L12.0008 14.58L17 10"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                />
+            </symbol>
+
+            <symbol
+                id="bag"
+                viewBox="0 0 24 24"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+            >
+                <path
+                    d="M16.5 8.63005C16.09 8.63005 15.75 8.29005 15.75 7.88005V6.50005C15.75 5.45006 15.3 4.43005 14.52 3.72005C13.73 3.00005 12.71 2.67005 11.63 2.77005C9.83 2.94005 8.25 4.78005 8.25 6.70005V7.67005C8.25 8.08005 7.91 8.42005 7.5 8.42005C7.09 8.42005 6.75 8.08005 6.75 7.67005V6.69005C6.75 4.00005 8.92 1.52005 11.49 1.27005C12.99 1.13005 14.43 1.60005 15.53 2.61005C16.62 3.60005 17.25 5.02005 17.25 6.50005V7.88005C17.25 8.29005 16.91 8.63005 16.5 8.63005Z"
+                    fill="currentColor"
+                />
+                <path
+                    d="M15.0001 22.75H9.00006C4.38006 22.75 3.52006 20.6 3.30006 18.51L2.55006 12.52C2.44006 11.44 2.40006 9.89 3.45006 8.73C4.35006 7.73 5.84006 7.25 8.00006 7.25H16.0001C18.1701 7.25 19.6601 7.74 20.5501 8.73C21.5901 9.89 21.5601 11.44 21.4501 12.5L20.7001 18.51C20.4801 20.6 19.6201 22.75 15.0001 22.75ZM8.00006 8.75C6.31006 8.75 5.15006 9.08 4.56006 9.74C4.07006 10.28 3.91006 11.11 4.04006 12.35L4.79006 18.34C4.96006 19.94 5.40006 21.26 9.00006 21.26H15.0001C18.6001 21.26 19.0401 19.95 19.2101 18.36L19.9601 12.35C20.0901 11.13 19.9301 10.3 19.4401 9.75C18.8501 9.08 17.6901 8.75 16.0001 8.75H8.00006Z"
+                    fill="currentColor"
+                />
+                <path
+                    d="M15.4199 13.1499C14.8599 13.1499 14.4099 12.6999 14.4099 12.1499C14.4099 11.5999 14.8599 11.1499 15.4099 11.1499C15.9599 11.1499 16.4099 11.5999 16.4099 12.1499C16.4099 12.6999 15.9699 13.1499 15.4199 13.1499Z"
+                    fill="currentColor"
+                />
+                <path
+                    d="M8.41991 13.1499C7.85991 13.1499 7.40991 12.6999 7.40991 12.1499C7.40991 11.5999 7.85991 11.1499 8.40991 11.1499C8.95991 11.1499 9.40991 11.5999 9.40991 12.1499C9.40991 12.6999 8.96991 13.1499 8.41991 13.1499Z"
+                    fill="currentColor"
+                />
+            </symbol>
+
+            <symbol
+                id="search"
+                viewBox="0 0 24 24"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+            >
+                <path
+                    d="M11.5 21.75C5.85 21.75 1.25 17.15 1.25 11.5C1.25 5.85 5.85 1.25 11.5 1.25C17.15 1.25 21.75 5.85 21.75 11.5C21.75 17.15 17.15 21.75 11.5 21.75ZM11.5 2.75C6.67 2.75 2.75 6.68 2.75 11.5C2.75 16.32 6.67 20.25 11.5 20.25C16.33 20.25 20.25 16.32 20.25 11.5C20.25 6.68 16.33 2.75 11.5 2.75Z"
+                    fill="currentColor"
+                />
+                <path
+                    d="M22 22.7499C21.81 22.7499 21.62 22.6799 21.47 22.5299L19.47 20.5299C19.18 20.2399 19.18 19.7599 19.47 19.4699C19.76 19.1799 20.24 19.1799 20.53 19.4699L22.53 21.4699C22.82 21.7599 22.82 22.2399 22.53 22.5299C22.38 22.6799 22.19 22.7499 22 22.7499Z"
+                    fill="currentColor"
+                />
+            </symbol>
+
+            <symbol
+                id="cross"
+                viewBox="0 0 24 24"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+            >
+                <path
+                    d="M18 6L6 18M18 18L6 6"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                />
+            </symbol>
+
+            <symbol
+                id="login-mobile"
+                viewBox="0 0 24 24"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+            >
+                <path
+                    d="M15.24 22.27H15.11C10.67 22.27 8.53002 20.52 8.16002 16.6C8.12002 16.19 8.42002 15.82 8.84002 15.78C9.25002 15.74 9.62002 16.05 9.66002 16.46C9.95002 19.6 11.43 20.77 15.12 20.77H15.25C19.32 20.77 20.76 19.33 20.76 15.26V8.74001C20.76 4.67001 19.32 3.23001 15.25 3.23001H15.12C11.41 3.23001 9.93002 4.42001 9.66002 7.62001C9.61002 8.03001 9.27002 8.34001 8.84002 8.30001C8.42002 8.27001 8.12001 7.90001 8.15001 7.49001C8.49001 3.51001 10.64 1.73001 15.11 1.73001H15.24C20.15 1.73001 22.25 3.83001 22.25 8.74001V15.26C22.25 20.17 20.15 22.27 15.24 22.27Z"
+                    fill="currentColor"
+                />
+                <path
+                    d="M14.88 12.75H2C1.59 12.75 1.25 12.41 1.25 12C1.25 11.59 1.59 11.25 2 11.25H14.88C15.29 11.25 15.63 11.59 15.63 12C15.63 12.41 15.3 12.75 14.88 12.75Z"
+                    fill="currentColor"
+                />
+                <path
+                    d="M12.6498 16.1C12.4598 16.1 12.2698 16.03 12.1198 15.88C11.8298 15.59 11.8298 15.11 12.1198 14.82L14.9398 12L12.1198 9.18C11.8298 8.89 11.8298 8.41 12.1198 8.12C12.4098 7.83 12.8898 7.83 13.1798 8.12L16.5298 11.47C16.8198 11.76 16.8198 12.24 16.5298 12.53L13.1798 15.88C13.0298 16.03 12.8398 16.1 12.6498 16.1Z"
+                    fill="currentColor"
+                />
+            </symbol>
+
+            <symbol
+                id="menu"
+                viewBox="0 0 24 24"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+            >
+                <path
+                    d="M21 7.75H3C2.59 7.75 2.25 7.41 2.25 7C2.25 6.59 2.59 6.25 3 6.25H21C21.41 6.25 21.75 6.59 21.75 7C21.75 7.41 21.41 7.75 21 7.75Z"
+                    fill="currentColor"
+                />
+                <path
+                    d="M21 12.75H3C2.59 12.75 2.25 12.41 2.25 12C2.25 11.59 2.59 11.25 3 11.25H21C21.41 11.25 21.75 11.59 21.75 12C21.75 12.41 21.41 12.75 21 12.75Z"
+                    fill="currentColor"
+                />
+                <path
+                    d="M21 17.75H3C2.59 17.75 2.25 17.41 2.25 17C2.25 16.59 2.59 16.25 3 16.25H21C21.41 16.25 21.75 16.59 21.75 17C21.75 17.41 21.41 17.75 21 17.75Z"
+                    fill="currentColor"
+                />
+            </symbol>
+
+            <symbol
+                id="move-left"
+                viewBox="0 0 24 24"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+            >
+                <path
+                    d="M9.56994 18.82C9.37994 18.82 9.18994 18.75 9.03994 18.6L2.96994 12.53C2.67994 12.24 2.67994 11.76 2.96994 11.47L9.03994 5.4C9.32994 5.11 9.80994 5.11 10.0999 5.4C10.3899 5.69 10.3899 6.17 10.0999 6.46L4.55994 12L10.0999 17.54C10.3899 17.83 10.3899 18.31 10.0999 18.6C9.95994 18.75 9.75994 18.82 9.56994 18.82Z"
+                    fill="currentColor"
+                />
+                <path
+                    d="M20.4999 12.75H3.66992C3.25992 12.75 2.91992 12.41 2.91992 12C2.91992 11.59 3.25992 11.25 3.66992 11.25H20.4999C20.9099 11.25 21.2499 11.59 21.2499 12C21.2499 12.41 20.9099 12.75 20.4999 12.75Z"
+                    fill="currentColor"
+                />
+            </symbol>
+
+            <symbol
+                id="telegram"
+                viewBox="0 0 32 32"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+            >
+                <path
+                    d="M27 0H5C2.23858 0 0 2.23858 0 5V27C0 29.7614 2.23858 32 5 32H27C29.7614 32 32 29.7614 32 27V5C32 2.23858 29.7614 0 27 0Z"
+                    fill="#0088CC"
+                />
+                <path
+                    d="M8.09992 15.7083C12.3949 13.8371 15.2589 12.6034 16.6919 12.0074C20.7834 10.3056 21.6335 10.01 22.1877 10.0001C22.3095 9.99805 22.582 10.0283 22.7586 10.1715C22.9076 10.2924 22.9486 10.4558 22.9683 10.5705C22.9879 10.6851 23.0123 10.9464 22.9929 11.1505C22.7712 13.4801 21.8118 19.1335 21.3237 21.7427C21.1172 22.8468 20.7105 23.217 20.3168 23.2532C19.4613 23.3319 18.8116 22.6878 17.9829 22.1446C16.6862 21.2946 15.9537 20.7654 14.695 19.936C13.2404 18.9774 14.1834 18.4506 15.0124 17.5896C15.2293 17.3643 18.999 13.9355 19.0719 13.6244C19.0811 13.5855 19.0895 13.4405 19.0034 13.3639C18.9172 13.2874 18.7901 13.3136 18.6983 13.3344C18.5683 13.3639 16.4968 14.7331 12.4839 17.4419C11.8959 17.8457 11.3633 18.0424 10.8862 18.0321C10.3601 18.0207 9.34822 17.7346 8.59598 17.4901C7.67333 17.1902 6.94002 17.0316 7.00388 16.5223C7.03714 16.257 7.40248 15.9856 8.09992 15.7083Z"
+                    fill="white"
+                />
+            </symbol>
+
+            <symbol
+                id="instagram"
+                viewBox="0 0 32 32"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+            >
+                <path
+                    d="M27 0H5C2.23858 0 0 2.23858 0 5V27C0 29.7614 2.23858 32 5 32H27C29.7614 32 32 29.7614 32 27V5C32 2.23858 29.7614 0 27 0Z"
+                    fill="#F00073"
+                />
+                <path
+                    d="M16 9.2C18.2 9.2 18.5 9.2 19.4 9.2C20.2 9.2 20.6 9.4 20.9 9.5C21.3 9.7 21.6 9.8 21.9 10.1C22.2 10.4 22.4 10.7 22.5 11.1C22.6 11.4 22.7 11.8 22.8 12.6C22.8 13.5 22.8 13.7 22.8 16C22.8 18.3 22.8 18.5 22.8 19.4C22.8 20.2 22.6 20.6 22.5 20.9C22.3 21.3 22.2 21.6 21.9 21.9C21.6 22.2 21.3 22.4 20.9 22.5C20.6 22.6 20.2 22.7 19.4 22.8C18.5 22.8 18.3 22.8 16 22.8C13.7 22.8 13.5 22.8 12.6 22.8C11.8 22.8 11.4 22.6 11.1 22.5C10.7 22.3 10.4 22.2 10.1 21.9C9.8 21.6 9.6 21.3 9.5 20.9C9.4 20.6 9.3 20.2 9.2 19.4C9.2 18.5 9.2 18.3 9.2 16C9.2 13.7 9.2 13.5 9.2 12.6C9.2 11.8 9.4 11.4 9.5 11.1C9.7 10.7 9.8 10.4 10.1 10.1C10.4 9.8 10.7 9.6 11.1 9.5C11.4 9.4 11.8 9.3 12.6 9.2C13.5 9.2 13.8 9.2 16 9.2ZM16 7.7C13.7 7.7 13.5 7.7 12.6 7.7C11.7 7.7 11.1 7.9 10.6 8.1C10.1 8.3 9.6 8.6 9.1 9.1C8.6 9.6 8.4 10 8.1 10.6C7.9 11.1 7.8 11.7 7.7 12.6C7.7 13.5 7.7 13.8 7.7 16C7.7 18.3 7.7 18.5 7.7 19.4C7.7 20.3 7.9 20.9 8.1 21.4C8.3 21.9 8.6 22.4 9.1 22.9C9.6 23.4 10 23.6 10.6 23.9C11.1 24.1 11.7 24.2 12.6 24.3C13.5 24.3 13.8 24.3 16 24.3C18.2 24.3 18.5 24.3 19.4 24.3C20.3 24.3 20.9 24.1 21.4 23.9C21.9 23.7 22.4 23.4 22.9 22.9C23.4 22.4 23.6 22 23.9 21.4C24.1 20.9 24.2 20.3 24.3 19.4C24.3 18.5 24.3 18.2 24.3 16C24.3 13.8 24.3 13.5 24.3 12.6C24.3 11.7 24.1 11.1 23.9 10.6C23.7 10.1 23.4 9.6 22.9 9.1C22.4 8.6 22 8.4 21.4 8.1C20.9 7.9 20.3 7.8 19.4 7.7C18.5 7.7 18.3 7.7 16 7.7Z"
+                    fill="white"
+                />
+                <path
+                    d="M16 11.7C13.6 11.7 11.7 13.6 11.7 16C11.7 18.4 13.6 20.3 16 20.3C18.4 20.3 20.3 18.4 20.3 16C20.3 13.6 18.4 11.7 16 11.7ZM16 18.8C14.5 18.8 13.2 17.6 13.2 16C13.2 14.5 14.4 13.2 16 13.2C17.5 13.2 18.8 14.4 18.8 16C18.8 17.5 17.5 18.8 16 18.8Z"
+                    fill="white"
+                />
+                <path
+                    d="M20.4 12.6C20.9523 12.6 21.4 12.1523 21.4 11.6C21.4 11.0477 20.9523 10.6 20.4 10.6C19.8477 10.6 19.4 11.0477 19.4 11.6C19.4 12.1523 19.8477 12.6 20.4 12.6Z"
+                    fill="white"
+                />
+            </symbol>
+
+            <symbol
+                id="star"
+                viewBox="0 0 24 24"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+            >
+                <path
+                    d="M13.73 3.51014L15.49 7.03014C15.73 7.52014 16.37 7.99014 16.91 8.08014L20.1 8.61014C22.14 8.95014 22.62 10.4301 21.15 11.8901L18.67 14.3701C18.25 14.7901 18.02 15.6001 18.15 16.1801L18.86 19.2501C19.42 21.6801 18.13 22.6201 15.98 21.3501L12.99 19.5801C12.45 19.2601 11.56 19.2601 11.01 19.5801L8.02003 21.3501C5.88003 22.6201 4.58003 21.6701 5.14003 19.2501L5.85003 16.1801C5.98003 15.6001 5.75003 14.7901 5.33003 14.3701L2.85003 11.8901C1.39003 10.4301 1.86003 8.95014 3.90003 8.61014L7.09003 8.08014C7.62003 7.99014 8.26003 7.52014 8.50003 7.03014L10.26 3.51014C11.22 1.60014 12.78 1.60014 13.73 3.51014Z"
+                    fill="currentColor"
+                />
+            </symbol>
+
+            <symbol
+                id="tick"
+                viewBox="0 0 24 24"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+            >
+                <path
+                    d="M8.94631 18.2346C8.59988 18.2344 8.26421 18.1142 7.99631 17.8946L3.51631 14.2246C2.90372 13.6924 2.8254 12.7696 3.33954 12.1418C3.85368 11.514 4.77384 11.4089 5.41631 11.9046L8.88631 14.7446L18.8863 5.53459C19.2622 5.08766 19.8633 4.8995 20.4269 5.05234C20.9905 5.20518 21.4142 5.67123 21.5128 6.24682C21.6114 6.82241 21.3669 7.40289 20.8863 7.73459L9.96631 17.8346C9.69 18.0935 9.32496 18.2367 8.94631 18.2346Z"
+                    fill="currentColor"
+                />
+            </symbol>
+            <symbol
+                id="power"
+                viewBox="0 0 24 24"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+            >
+                <path
+                    d="M12 11.5V4M6.70835 6C5.04751 7.46589 4 9.61061 4 12C4 16.4183 7.58172 20 12 20C16.4183 20 20 16.4183 20 12C20 9.61061 18.9525 7.46589 17.2916 6"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                />
+            </symbol>
+        </svg>
+
+        <!-- Header -->
+        <header class="header">
+            <!-- Container -->
+            <div class="container">
+                <!-- Content -->
+                <div class="header-wrapper">
+                    <!-- Top -->
+                    <div class="header-wrapper--top">
+                        <!-- Mobile Menu Btn -->
+                        <span class="mobile-menu__btn">
+                            <svg class="mobile-menu__icon">
+                                <use href="#menu"></use>
+                            </svg>
+                        </span>
+                        <!-- Mobile Menu Content -->
+                        <div class="mobile-menu">
+                            <!-- mobile menu header -->
+                            <div class="mobile-menu__header">
+                                <!-- Logo -->
+                                <span class="mobile-menu__text">منو</span>
+                                <!-- Close Btn -->
+                                <span class="close-btn">
+                                    <svg class="">
+                                        <use href="#cross"></use>
+                                    </svg>
+                                </span>
+                            </div>
+                            <!-- mobile menu body -->
+                            <div class="mobile-menu__body">
+                                <ul class="mobile-menu__list">
+                                    <!-- Loaded From Js -->
+                                </ul>
+                            </div>
+                        </div>
+                        <!-- Logo -->
+                        <h4>
+                            <a class="logo" href="/">
+                                <span class="title">Rostami</span>
+                                <span class="caption">Optic</span>
+                            </a>
+                        </h4>
+                        <!-- Login / Register -->
+                        <a class="primary-btn login-btn" href="/login.html">
+                            <!-- loaded from header.js -->
+                            <span class="login-btn__text"></span>
+                            <svg class="login-btn__icon">
+                                <use></use>
+                            </svg>
+                        </a>
+                    </div>
+                    <!-- Mobile Logo -->
+                    <h4>
+                        <a class="mobile-logo" href="/index.html">
+                            <span class="title">Rostami</span>
+                            <span class="caption">Optic</span>
+                        </a>
+                    </h4>
+                    <!-- navigate -->
+                    <div class="nav">
+                        <!-- Menu -->
+                        <ul class="menu">
+                            <!-- Loaded From Js -->
+                        </ul>
+                        <!-- Btns -->
+                        <div class="header-btns">
+                            <!-- Search -->
+                            <a href="#" class="search-btn">
+                                <svg class="search-btn__icon">
+                                    <use href="#search"></use>
+                                </svg>
+                            </a>
+                            <!-- Search Modal -->
+                            <div class="search-modal">
+                                <!-- Modal Close Btn -->
+                                <span class="search-modal__btn">
+                                    <svg class="search-modal__btn--icon">
+                                        <use href="#cross"></use>
+                                    </svg>
+                                </span>
+                                <!-- Content -->
+                                <div class="search-content">
+                                    <!-- Search Modal Header -->
+                                    <div class="search-header">
+                                        <input
+                                            class="search-modal__input"
+                                            type="text"
+                                            name="search"
+                                            id="search"
+                                            placeholder="جستجو کنید ..."
+                                        />
+                                    </div>
+                                    <!-- Search Modal Body -->
+                                    <div class="search-body">
+                                        <!-- Search Results -->
+                                        <div class="search-result">
+                                            <!-- Loaded From Header.js -->
+                                        </div>
+                                        <!-- No Result -->
+                                        <span class="search-result__error">
+                                            نتیجه ای یافت نشد !
+                                        </span>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- basket -->
+                            <div class="header-basket">
+                                <!-- basket btn -->
+                                <a class="basket-btn" href="#">
+                                    <!-- icon -->
+                                    <svg class="basket-btn__icon">
+                                        <use href="#bag"></use>
+                                    </svg>
+                                    <!-- badge -->
+                                    <span class="basket-btn__badge">2</span>
+                                </a>
+                            </div>
+                            <!-- Basket Modal -->
+                            <div class="basket-modal">
+                                <div class="basket-modal--top">
+                                    <!-- Basket Modal Header -->
+                                    <div class="basket-header">
+                                        <!-- basket header title -->
+                                        <span class="basket-header__title">
+                                            سبد خرید
+                                        </span>
+                                        <!-- basket header close -->
+                                        <span class="basket-header__btn">
+                                            <svg>
+                                                <use href="#cross"></use>
+                                            </svg>
+                                        </span>
+                                    </div>
+                                    <!-- Basket Modal Body -->
+                                    <div class="basket-body">
+                                        <!-- Loaded From Js -->
+                                    </div>
+                                </div>
+                                <!-- Basket Modal Footer -->
+                                <div class="basket-footer">
+                                    <!-- total price -->
+                                    <div class="basket-footer__total-price">
+                                        <span class="basket-footer__label">
+                                            جمع کل:
+                                        </span>
+                                        <div class="basket-footer__price">
+                                            <span class="price">7،480،000</span>
+                                            <span class="label">تومان</span>
+                                        </div>
+                                    </div>
+                                    <!-- payment btn -->
+                                    <a
+                                        class="basket-payment__btn primary-btn"
+                                       href="/basket.html"
+                                    >
+                                        تسویه حساب
+                                    </a>
+                                </div>
+                            </div>
+                            <!-- Login Mobile Btn -->
+                            <a class="login-btn--mobile" href="#">
+                                <svg class="login-btn__icon">
+                                    <use href="#login-mobile"></use>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Mobile search bar -->
+                <div class="mobile-search">
+                    <input
+                        class="mobile-search__input"
+                        type="text"
+                        name="mobile-search"
+                        id="mobile-search"
+                        placeholder="بگو دنبال چی هستی"
+                    />
+                </div>
+            </div>
+        </header>
+        <!-- Main -->
+        <main class="main">
+            <!-- container -->
+            <div class="container">
+                <!-- breadcrumb -->
+                <div class="breadcrumb">
+                    <ul class="breadcrumb-list">
+                        <li class="breadcrumb-list__item">
+                            <a class="breadcrumb-list__link" href="#">خانه</a>
+                        </li>
+                        <li class="breadcrumb-list__item">
+                            <svg class="breadcrumb-list__icon">
+                                <use href="#chevron-down"></use>
+                            </svg>
+                        </li>
+                        <li class="breadcrumb-list__item">
+                            <a class="breadcrumb-list__link" href="#">
+                                محصولات
+                            </a>
+                        </li>
+                        <li class="breadcrumb-list__item">
+                            <svg class="breadcrumb-list__icon">
+                                <use href="#chevron-down"></use>
+                            </svg>
+                        </li>
+                        <li class="breadcrumb-list__item">
+                            <a class="breadcrumb-list__link" href="#">
+                                عینک آفتابی ریبن
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+                <!-- Product detail -->
+                <div class="product-info">
+                    <!-- infos -->
+                    <div class="product-info__wrapper">
+                        <!-- Product Image Slider -->
+                        <div class="product-image__wrapper">
+                            <!-- Swiper -->
+                            <div
+                                style="
+                                    --swiper-navigation-color: #fff;
+                                    --swiper-pagination-color: #fff;
+                                "
+                                class="swiper mainSwiper"
+                            >
+                                <div class="swiper-wrapper">
+                                    <!-- Loaded From Product-Detail.js -->
+                                </div>
+                                <div class="swiper-button-next"></div>
+                                <div class="swiper-button-prev"></div>
+                            </div>
+                            <div thumbsSlider="" class="swiper thumbsSwiper">
+                                <div class="swiper-wrapper">
+                                    <!-- Loaded From Product-Detail.js -->
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Product Description -->
+                        <div class="product-info__content">
+                            <!-- description -->
+                            <h6 class="product__description">
+                                <!-- Loaded From product-detail.js -->
+                            </h6>
+                            <!-- rate & color selection -->
+                            <div class="product-action">
+                                <!-- color selection -->
+                                <div class="color-selection">
+                                    <span class="color-selection__title">
+                                        انتخاب رنگ:
+                                    </span>
+                                    <div class="product-colors">
+                                        <!-- Loaded From prodcut-detail.js -->
+                                    </div>
+                                </div>
+                                <!-- rate -->
+                                <div class="product-rate__wrapper">
+                                    <!-- star icon -->
+                                    <div class="product-rate__icons">
+                                        <!-- <svg class="product-rate__icon">
+                                            <use href="#star"></use>
+                                        </svg> -->
+                                    </div>
+                                    <span class="product-rate__value">
+                                        (4.4/5)
+                                    </span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- cart btn -->
+                    <div class="product-info__basket">
+                        <div class="product-info__price">
+                            <span class="product-price__label">قیمت محصول</span>
+                            <div class="product-price__wrapper">
+                                <span class="product-price__value"></span>
+                                <span class="product-discount__value"></span>
+                            </div>
+                        </div>
+                        <a href="#" class="primary-btn"> افزودن به سبد خرید </a>
+                    </div>
+                </div>
+                <!-- Product informations -->
+                <div class="product-main">
+                    <!-- product main menu -->
+                    <div class="product-main__menu">
+                        <h6 class="product-main__title">مشخصات محصول</h6>
+                        <ul class="main-menu__list">
+                            <li class="main-menu__item">
+                                <a
+                                    id="size"
+                                    href="#"
+                                    class="main-menu__link main-menu__link--active"
+                                >
+                                    اطلاعات سایز
+                                </a>
+                            </li>
+                            <li class="main-menu__item">
+                                <a id="frame" href="#" class="main-menu__link">
+                                    اطلاعات فریم
+                                </a>
+                            </li>
+                            <li class="main-menu__item">
+                                <a id="color" href="#" class="main-menu__link">
+                                    رنگ
+                                </a>
+                            </li>
+                            <li class="main-menu__item">
+                                <a
+                                    id="general"
+                                    href="#"
+                                    class="main-menu__link"
+                                >
+                                    اطلاعات کلی
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                    <!-- Product Information Item Content -->
+                    <div class="product-information__content">
+                        <!-- Product Information About Size -->
+                        <div
+                            data-key-id="size"
+                            class="information size-information information--active"
+                        >
+                            <span class="size-information__title">
+                                اطلاعات سایز
+                            </span>
+                            <div class="size-information__list">
+                                <div class="size-information__item">
+                                    <span class="size-information__label">
+                                        سایز
+                                    </span>
+                                    <span class="size-information__value">
+                                        استاندارد
+                                    </span>
+                                </div>
+                                <div class="size-information__item">
+                                    <span class="size-information__label">
+                                        طول دسته
+                                    </span>
+                                    <span class="size-information__value">
+                                        140
+                                    </span>
+                                </div>
+                                <div class="size-information__item">
+                                    <span class="size-information__label">
+                                        عرض عدسی
+                                    </span>
+                                    <span class="size-information__value">
+                                        53
+                                    </span>
+                                </div>
+                                <div class="size-information__item">
+                                    <span class="size-information__label">
+                                        اندازه پل
+                                    </span>
+                                    <span class="size-information__value">
+                                        19
+                                    </span>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Product Information About Frame -->
+                        <div
+                            data-key-id="frame"
+                            class="information frame-information"
+                        >
+                            <span class="frame-information__title">
+                                اطلاعات فریم
+                            </span>
+                            <div class="frame-information__list">
+                                <div class="frame-information__item">
+                                    <span class="frame-information__label">
+                                        جنس فریم
+                                    </span>
+                                    <span class="frame-information__value">
+                                        TR90 (کائوچو) , ترکیب کائوچو و فلز
+                                    </span>
+                                </div>
+                                <div class="frame-information__item">
+                                    <span class="frame-information__label">
+                                        شکل فریم
+                                    </span>
+                                    <span class="frame-information__value">
+                                        پروانه ای
+                                    </span>
+                                </div>
+                                <div class="frame-information__item">
+                                    <span class="frame-information__label">
+                                        شکل صورت
+                                    </span>
+                                    <span class="frame-information__value">
+                                        بیضی شکل , دایره‌ای شکل , قلبی شکل ,
+                                        مربعی شکل
+                                    </span>
+                                </div>
+                                <div class="frame-information__item">
+                                    <span class="frame-information__label">
+                                        نوع فریم
+                                    </span>
+                                    <span class="frame-information__value">
+                                        تمام فریم
+                                    </span>
+                                </div>
+                                <div class="frame-information__item">
+                                    <span class="frame-information__label">
+                                        ویژگی عدسی
+                                    </span>
+                                    <span class="frame-information__value">
+                                        UV400 , پلاریزه
+                                    </span>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Product Information About Color -->
+                        <div
+                            data-key-id="color"
+                            class="information color-information"
+                        >
+                            <span class="color-information__title"> رنگ </span>
+                            <div class="color-information__list">
+                                <div class="color-information__item">
+                                    <span class="color-information__label">
+                                        نوع رنگ فریم
+                                    </span>
+                                    <span class="color-information__value">
+                                        براق , مات
+                                    </span>
+                                </div>
+                                <div class="color-information__item">
+                                    <span class="color-information__label">
+                                        رنگ عدسی
+                                    </span>
+                                    <span class="color-information__value">
+                                        دودی , قهوه ای
+                                    </span>
+                                </div>
+                                <div class="color-information__item">
+                                    <span class="color-information__label">
+                                        رنگ
+                                    </span>
+                                    <span class="color-information__value">
+                                        سبز یشمی , سرمه‌ای مات , شفاف طوسی ,
+                                        طوسی براق , طوسی مات , قهوه‌ای مات ,
+                                        مشکی براق , مشکی مات
+                                    </span>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Product Information About General -->
+                        <div
+                            data-key-id="general"
+                            class="information general-information"
+                        >
+                            <span class="general-information__title">
+                                اطلاعات کلی
+                            </span>
+                            <div class="general-information__list">
+                                <div class="general-information__item">
+                                    <span class="general-information__label">
+                                        جنسیت
+                                    </span>
+                                    <span class="general-information__value">
+                                        دخترانه , زنانه
+                                    </span>
+                                </div>
+                                <div class="general-information__item">
+                                    <span class="general-information__label">
+                                        مبدا برند
+                                    </span>
+                                    <span class="general-information__value">
+                                        ترکیه
+                                    </span>
+                                </div>
+                                <div class="general-information__item">
+                                    <span class="general-information__label">
+                                        کشور سازنده
+                                    </span>
+                                    <span class="general-information__value">
+                                        ترکیه
+                                    </span>
+                                </div>
+                                <div class="general-information__item">
+                                    <span class="general-information__label">
+                                        برند
+                                    </span>
+                                    <span class="general-information__value">
+                                        ایسپریت | Speret
+                                    </span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Product Descriptions -->
+                <div class="product-description">
+                    <h6 class="product-main__title">توضیحات</h6>
+                    <div class="product-description__content">
+                        <div class="description-item">
+                            <h5 class="description-item__title">
+                                عینک آفتابی زنانه ریبن مدل RayBan RB3774D
+                            </h5>
+                            <p class="product-description__text">
+                                دید واضح و راحتی بیشتر! عینک آفتابی SPERET با
+                                فریم کائوچویی، انتخابی عالی برای کسانی است که به
+                                دنبال یک عینک با کیفیت بالا و راحتی زیاد هستند.
+                                این مدل با لنزهای پلاریزه و محافظ UV400، چشم‌های
+                                شما را از آسیب‌های ناشی از نور خورشید و
+                                بازتاب‌ها محافظت می‌کند و تجربه‌ای فوق‌العاده
+                                برای فعالیت‌های بیرونی فراهم می‌آورد.عینک آفتابی
+                                SPERET با فریم کائوچویی، گزینه‌ای بسیار راحت و
+                                مقاوم برای استفاده طولانی‌مدت است. همچنین،
+                                لنزهای پلاریزه آن به کاهش خیرگی و بازتاب‌های
+                                آزاردهنده کمک می‌کنند، که به‌ویژه در هنگام
+                                رانندگی و فعالیت‌های بیرونی مفید است.
+                            </p>
+                        </div>
+                        <div class="description-item">
+                            <h5 class="description-item__title">
+                                ویژگی های عینک
+                            </h5>
+                            <div class="product-features">
+                                <div class="product-feature">
+                                    <svg class="product-feature__icon">
+                                        <use href="#tick"></use>
+                                    </svg>
+                                    <span class="product-feature__title">
+                                        فریم کائوچویی
+                                    </span>
+                                    <span>-</span>
+                                    <span class="product-feature__value">
+                                        سبک، نرم و مقاوم در برابر تغییر شکل
+                                    </span>
+                                </div>
+                                <div class="product-feature">
+                                    <svg class="product-feature__icon">
+                                        <use href="#tick"></use>
+                                    </svg>
+                                    <span class="product-feature__title">
+                                        لنز پلاریزه + UV400
+                                    </span>
+                                    <span>-</span>
+                                    <span class="product-feature__value">
+                                        کاهش نورهای مزاحم و محافظت ۱۰۰٪ از چشمان
+                                        شما
+                                    </span>
+                                </div>
+                                <div class="product-feature">
+                                    <svg class="product-feature__icon">
+                                        <use href="#tick"></use>
+                                    </svg>
+                                    <span class="product-feature__title">
+                                        طراحی ارگونومیک
+                                    </span>
+                                    <span>-</span>
+                                    <span class="product-feature__value">
+                                        فیت راحت بر روی صورت برای استفاده
+                                        طولانی‌مدت
+                                    </span>
+                                </div>
+                                <div class="product-feature">
+                                    <svg class="product-feature__icon">
+                                        <use href="#tick"></use>
+                                    </svg>
+                                    <span class="product-feature__title">
+                                        مناسب برای رانندگی، ورزش‌های خارج از
+                                        منزل و استفاده روزمره
+                                    </span>
+                                </div>
+                                <div class="product-feature">
+                                    <svg class="product-feature__icon">
+                                        <use href="#tick"></use>
+                                    </svg>
+                                    <span class="product-feature__title">
+                                        طراحی مدرن و شیک
+                                    </span>
+                                    <span>-</span>
+                                    <span class="product-feature__value">
+                                        مناسب برای آقایان و خانم‌ها
+                                    </span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- User Comments -->
+                <div class="comments">
+                    <div class="comments-header">
+                        <h6 class="product-main__title comments-header__title">
+                            نظرات
+                        </h6>
+                    </div>
+                    <div class="comments-content">
+                        <!-- Comments List -->
+                        <div class="comments-list__wrapper">
+                            <!-- Loaded From product-detail.js -->
+                        </div>
+                        <!-- Comments Form -->
+                        <div class="comments-form__wrapper">
+                            <h6 class="comments-form__title">
+                                دیدگاه خود را بنویسید
+                            </h6>
+                            <form action="#" class="comments-form">
+                                <div class="comments-form__group">
+                                    <label
+                                        for="name"
+                                        class="comments-from__label"
+                                    >
+                                        نام
+                                    </label>
+                                    <input
+                                        placeholder="آرمین مشرقی"
+                                        name="name"
+                                        type="text"
+                                        class="my-input comments-form__input"
+                                    />
+                                </div>
+                                <div class="comments-form__group">
+                                    <label
+                                        for="email"
+                                        class="comments-from__label"
+                                    >
+                                        ایمیل
+                                    </label>
+                                    <input
+                                        placeholder="example@gmail.com"
+                                        name="email"
+                                        type="text"
+                                        class="my-input comments-form__input"
+                                    />
+                                </div>
+                                <div class="comments-form__group">
+                                    <label
+                                        for="description"
+                                        class="comments-from__label"
+                                    >
+                                        دیدگاه شما
+                                    </label>
+                                    <textarea
+                                        class="my-input comments-form__input"
+                                        placeholder="دیگاه خود را بنویسید ..."
+                                        name="description"
+                                        id="#comment-description"
+                                    ></textarea>
+                                </div>
+                                <button
+                                    type="submit"
+                                    class="primary-btn comments-form__btn"
+                                >
+                                    ارسال
+                                </button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+                <!-- Most Popular Products Slider -->
+                <div class="popular-products">
+                    <!-- wrapper -->
+                    <div class="popular-products__content">
+                        <!-- header -->
+                        <div class="section-header">
+                            <h4 class="section-header__title">
+                                بیشترین تخفیفات
+                            </h4>
+                        </div>
+                        <!-- Swiper -->
+                        <div class="swiper discountedSwiper">
+                            <div
+                                id="discounted-products"
+                                class="swiper-wrapper"
+                            >
+                                <!-- Loaded From product-detail.js -->
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+        <!-- Footer -->
+        <footer class="footer">
+            <!-- container -->
+            <div class="container">
+                <!-- wrapper -->
+                <div class="footer-wrapper">
+                    <!-- right side -->
+                    <div class="footer-wrapper--right">
+                        <!-- Logo -->
+                        <h4 class="footer-logo">
+                            <a class="logo" href="/">
+                                <span class="title">Rostami</span>
+                                <span class="caption">Optic</span>
+                            </a>
+                        </h4>
+                        <!-- description -->
+                        <p class="footer-wrapper--right__description">
+                            لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از
+                            صنعت چاپ و با استفاده از طراحان گرافیک است چاپگرها و
+                            متون بلکه روزنامه و مجله در ستون و سطرآنچنان که لازم
+                            است و برای شرایط فعلی تکنولوژی مورد نیاز و کاربردهای
+                            متنوع با هدف بهبود ابزارهای کاربردی می باشد کتابهای
+                            زیادی در شصت و سه درصد گذشته حال و آینده
+                        </p>
+                    </div>
+                    <!-- middle -->
+                    <div class="footer-wrapper--middle">
+                        <h5 class="footer__title">دسترسی سریع</h5>
+                        <ul class="footer-menu">
+                            <li class="footer-menu__item">
+                                <a
+                                    class="footer-menu__link"
+                                    href="/contact-us.html"
+                                >
+                                    تماس با ما
+                                </a>
+                            </li>
+                            <li class="footer-menu__item">
+                                <a
+                                    class="footer-menu__link"
+                                    href="/about-us.html"
+                                >
+                                    درباره ما
+                                </a>
+                            </li>
+                            <li class="footer-menu__item">
+                                <a
+                                    class="footer-menu__link"
+                                    href="/products.html"
+                                >
+                                    محصولات
+                                </a>
+                            </li>
+                            <li class="footer-menu__item">
+                                <a
+                                    class="footer-menu__link"
+                                    href="/products.html?offer=true"
+                                >
+                                    تخفیفات ویژه
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                    <!-- middle -->
+                    <div class="footer-wrapper--middle">
+                        <h5 class="footer__title">محصولات</h5>
+                        <ul class="footer-menu">
+                            <li class="footer-menu__item">
+                                <a
+                                    class="footer-menu__link"
+                                    href="/products.html?category=prescription-glasses"
+                                >
+                                    عینک طبی
+                                </a>
+                            </li>
+                            <li class="footer-menu__item">
+                                <a
+                                    class="footer-menu__link"
+                                    href="/products.html?category=sun-glasses"
+                                >
+                                    عینک آفتابی
+                                </a>
+                            </li>
+                            <li class="footer-menu__item">
+                                <a
+                                    class="footer-menu__link"
+                                    href="/products.html?category=computer-glasses"
+                                >
+                                    عینک بلوکات
+                                </a>
+                            </li>
+                            <li class="footer-menu__item">
+                                <a
+                                    class="footer-menu__link"
+                                    href="/products.html?category=accessories"
+                                >
+                                    لوازم جانبی
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                    <!-- left side -->
+                    <div class="footer-wrapper--left">
+                        <h5 class="footer__title">تماس با ما</h5>
+                        <div class="footer-contactus">
+                            <!-- Phone Info -->
+                            <div class="footer-phone__info">
+                                <h6 class="footer-phone__label">شماره تماس:</h6>
+                                <div class="footer-phone__text">
+                                    +98912****455
+                                </div>
+                            </div>
+                            <!-- Address Info -->
+
+                            <div class="footer-address__info">
+                                <h6 class="footer-address__label">
+                                    آدرس فروشگاه:
+                                </h6>
+                                <div class="footer-address__caption">
+                                    شیراز، هفت تیر، معدل غربی (محله ی فلسطین)
+                                </div>
+                            </div>
+                            <!-- Social Media & Enamad Info -->
+
+                            <div class="footer-media">
+                                <h6 class="footer-social__label">
+                                    شبکه های اجتماعی:
+                                </h6>
+                                <div class="footer-media__wrapper">
+                                    <div class="footer-social__wrapper">
+                                        <a href="#" class="social-media">
+                                            <svg class="social-media__icon">
+                                                <use href="#instagram"></use>
+                                            </svg>
+                                        </a>
+                                        <a href="#" class="social-media">
+                                            <svg class="social-media__icon">
+                                                <use href="#telegram"></use>
+                                            </svg>
+                                        </a>
+                                    </div>
+                                    <!-- Enamad -->
+                                    <div class="footer-enamad">
+                                        <a href="#" class="enamad">
+                                            <img
+                                                class="enamad__img"
+                                                src="/assets/images/enamad.png"
+                                                alt="Enamad"
+                                            />
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </footer>
+        <!-- Modal -->
+        <div class="modal"></div>
+        <script type="module" src="./scripts/header.js"></script>
+        <script type="module" src="./scripts/product-detail.js"></script>
+        <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+    </body>
+</html>

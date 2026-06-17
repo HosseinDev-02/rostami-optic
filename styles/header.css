@@ -1,0 +1,690 @@
+/* Start Codding Header Styles */
+
+.header {
+    background-color: white;
+    box-shadow: 0 0 4px 1px rgba(0, 0, 0, 5%);
+}
+
+.header-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-block: 16px;
+    border-bottom: 1px solid var(--color-border);
+}
+
+.header-wrapper--top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-block: 0;
+}
+
+.mobile-menu__btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.mobile-menu__icon {
+    width: 28px;
+    height: 28px;
+}
+
+.mobile-logo,
+.logo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.mobile-logo .title,
+.logo .title {
+    font-family: "Aquire Bold";
+    font-size: 24px;
+    line-height: 24px;
+    color: var(--color-primary);
+}
+
+.mobile-logo .caption,
+.logo .caption {
+    font-family: "Aquire Regular";
+    line-height: 18px;
+}
+
+.mobile-menu {
+    position: fixed;
+    right: -320px;
+    top: 0;
+    bottom: 0;
+    height: 100%;
+    background-color: white;
+    width: 320px;
+    box-shadow: 0 0 4px 1px rgba(0, 0, 0, 5%);
+    z-index: 100;
+    transition: all 200ms ease-in;
+}
+
+.mobile-menu--show {
+    right: 0;
+}
+
+.mobile-menu__header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 16px;
+    border-bottom: 1px solid var(--color-border);
+}
+
+.mobile-menu__text {
+    font-size: 18px;
+    font-family: 'Vazir Medium';
+}
+
+.close-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.mobile-menu__body {
+    padding-inline: 16px;
+}
+
+.mobile-menu__list {}
+
+.mobile-menu__item {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.mobile-menu__item--open {}
+
+.mobile-menu__item--open .mobile-menu__submenu {
+    max-height: 200px;
+    padding: 12px;
+    /* opacity: 1; */
+}
+
+.mobile-menu__item:not(:last-child) {
+    border-bottom: 1px solid var(--color-border);
+}
+
+.mobile-menu__link {
+    padding-block: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 15px;
+    font-family: "Vazir Medium";
+}
+
+.mobile-menu__link span {}
+
+.mobile-menu__link svg {
+    width: 16px;
+    height: 16px;
+}
+
+.close-btn svg {
+    width: 24px;
+    height: 24px;
+}
+
+.mobile-menu__submenu {
+    /* display: flex; */
+    flex-direction: column;
+    gap: 8px;
+    font-size: 15px;
+    font-family: 'Vazir Medium';
+    background-color: var(--bg-secondary-btn);
+    border-radius: 4px;
+    overflow: hidden;
+    padding: 0;
+    max-height: 0px;
+    /* opacity: 0; */
+    display: flex;
+    transition: all 200ms ease-out;
+}
+
+.mobile-menu__submenu--link {}
+
+.logo {
+    /* font-size: 24px; */
+    /* line-height: 24px; */
+    /* width: 100px;
+    height: 100px;
+    display: none; */
+    display: none;
+}
+
+.logo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.login-btn {
+    display: none;
+    /* background-color: #E3F2FD;
+    color: var(--color-primary); */
+}
+
+.login-btn__text {}
+
+.login-btn__icon {
+    width: 28px;
+    height: 28px;
+    flex: 1;
+}
+
+.nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* Menu */
+
+.menu {
+    display: none;
+    align-items: center;
+    gap: 12px;
+}
+
+.menu-item {
+    position: relative;
+    padding-block: 16px;
+}
+
+.menu-link {
+    display: flex;
+    align-items: center;
+    /* gap: 4px; */
+    transition: all 200ms ease-in;
+}
+
+.menu-item:hover .menu-link {
+    color: var(--color-primary);
+}
+
+.menu-item:hover .menu-link__icon {
+    rotate: 180deg;
+}
+
+.menu-link__text {}
+
+.menu-link__icon {
+    width: 20px;
+    height: 20px;
+    flex: 1;
+    transition: all 200ms ease-in;
+}
+
+.submenu {
+    position: absolute;
+    top: 100%;
+    right: 0;
+    background-color: white;
+    padding: 16px;
+    border-radius: 8px;
+    width: 156px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    font-size: 15px;
+    font-family: "Vazir Medium";
+    box-shadow: 0 0 4px 1px rgba(0, 0, 0, 5%);
+    transition: all 200ms ease-in;
+    transition-delay: 75ms;
+    opacity: 0;
+    visibility: hidden;
+    z-index: 50;
+}
+
+.menu-item:hover .submenu {
+    opacity: 1;
+    visibility: visible;
+}
+
+.submenu-link {
+    transition: all 200ms ease-in;
+}
+
+.submenu-link:hover {
+    color: var(--color-primary);
+}
+
+/* Header Btns */
+
+.header-btns {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+/* Search Btn */
+.search-btn {
+    display: none;
+    align-items: center;
+    justify-content: center;
+}
+
+.search-btn__icon {
+    width: 24px;
+    height: 24px;
+}
+
+.search-modal {
+    position: fixed;
+    inset: 0;
+    left: 16px;
+    right: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 100;
+    flex-direction: column;
+    gap: 20px;
+    visibility: hidden;
+    opacity: 0;
+    transition: all 200ms ease-in;
+}
+
+.search-modal--show {
+    visibility: visible;
+    opacity: 1;
+}
+
+.search-modal__btn {
+    background-color: white;
+    border-radius: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    cursor: pointer;
+}
+
+.search-modal__btn--icon {
+    width: 24px;
+    height: 24px;
+}
+
+.search-content {
+    max-width: 920px;
+    width: 100%;
+    border-radius: 12px;
+    background-color: white;
+    padding: 20px;
+    position: relative;
+}
+
+.search-header {}
+
+.search-modal__input {
+    height: 56px;
+    width: 100%;
+    outline: none;
+    border: none;
+    background-color: var(--color-border);
+    padding-inline: 16px;
+    border-radius: 8px;
+    font: inherit;
+}
+
+.search-body {
+    padding-top: 20px;
+}
+
+.search-result {
+    max-height: 640px;
+    overflow-y: auto;
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    box-sizing: border-box;
+}
+
+.search-item {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    color: var(--color-caption);
+    padding: 20px;
+    background-color: white;
+    /* border: 1px solid var(--color-border); */
+    box-sizing: border-box;
+    /* box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 5%); */
+}
+
+.search-item::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border: 1px solid var(--color-border); /* بُرْدر پیش‌فرض */
+    box-sizing: border-box; /* خیلی مهم! */
+    /* حالا محدودیت‌ها رو اعمال می‌کنیم */
+    border-right: none;
+    border-bottom: none;
+  }
+
+.search-item:nth-child(3n)::after {
+    border-left: none;
+}
+
+.search-item:nth-last-child(-n + 3)::after {
+    /* این انتخابگر فقط آیتم‌هایی رو که در 3 تای آخر لیست هستن انتخاب می‌کنه */
+    /* این برای ردیف آخر مناسبه */
+    border-bottom: 1px solid var(--color-border);
+}
+
+.search-item:last-child:after {
+    /* border-left: none; */
+}
+
+.search-image {
+    width: 160px;
+    height: 180px;
+}
+
+.search-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.search-item__body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+}
+
+.search-item__desc {
+    text-align: center;
+    font-size: 15px;
+    transition: color 200ms ease-in;
+}
+
+.search-item__price {
+    text-align: center;
+}
+
+.search-item__price--value {
+    font-family: 'Vazir Bold';
+}
+
+.search-item__price--label {
+    font-size: 15px;
+}
+
+.search-result__error {
+    font-family: "Vazir Medium";   
+    color: var(--color-error);
+    display: inline-block;
+}
+
+/* Basket Btn */
+
+.basket-btn {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.basket-btn__icon {
+    width: 28px;
+    height: 28px;
+}
+
+.basket-btn__badge {
+    position: absolute;
+    top: -4px;
+    left: -4px;
+    /* line-height: 16px; */
+    font-size: 14px;
+    font-family: 'Vazir Medium';
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 100%;
+    background-color: #f59e0b;
+    width: 18px;
+    height: 18px;
+}
+
+.basket-content {
+    display: none;
+}
+
+/* Basket Modal */
+
+.basket-modal {
+    position: fixed;
+    left: -320px;
+    top: 0;
+    bottom: 0;
+    width: 320px;
+    height: 100%;
+    background-color: white;
+    box-shadow: 0 0 4px 1px rgba(0, 0, 0, 5%);
+    padding-top: 16px;
+    z-index: 100;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    transition: all 200ms ease-in;
+}
+
+.basket-modal--top {
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    overflow: auto;
+}
+
+.basket-modal--show {
+    left: 0;
+}
+
+.basket-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-bottom: 16px;
+    padding-inline: 16px;
+    border-bottom: 1px solid var(--color-border);
+}
+
+.basket-header__title {
+    font-size: 18px;
+    font-family: "Vazir Medium";
+}
+
+.basket-header__btn {
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.basket-header__btn svg {
+    width: 24px;
+    height: 24px;
+}
+
+.basket-body {
+    /* flex-grow: 1; */
+    overflow-y: auto;
+}
+
+.basket-item:not(:last-child) {
+    border-bottom: 1px solid var(--color-border);
+}
+
+.basket-item:first-child {
+    border-bottom: 1px solid var(--color-border);
+}
+
+.basket-item {
+    padding: 16px;
+    display: block;
+}
+
+.basket-item--top {
+    display: flex;
+    align-items: start;
+    justify-content: space-between;
+    gap: 4px;
+}
+
+.basket-item__image {
+    width: 56px;
+    height: 56px;
+}
+
+.basket-item__caption {
+    font-size: 15px;
+    font-family: 'Vazir Medium';
+    color: var(--text-secondary);
+    transition: color 200ms ease-in;
+}
+
+
+.basket-item__caption:hover {
+    color: var(--color-primary);
+}
+
+.basket-item__close-btn {}
+
+.basket-item__close-btn svg {
+    width: 16px;
+    height: 16px;
+}
+
+.basket-item--bottom {
+    margin-top: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.item-count {
+    display: inline-flex;
+    align-items: center;
+    border: 1px solid var(--color-border);
+    border-radius: 8px;
+}
+
+.item-count__minus,
+.item-count__plus,
+.item-count__value {
+    width: 30px;
+    height: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 15px;
+    font-family: 'Vazir Medium';
+    cursor: pointer;
+}
+
+.item-count__plus {}
+
+.item-count__value {
+    border-inline: 1px solid var(--color-border);
+    pointer-events: none;
+}
+
+.item-count__minus {}
+
+.item-price {
+    
+}
+
+.item-price__text {
+    font-size: 14px;
+    font-family: 'Vazir Bold';
+}
+
+.item-price__symbol {
+    font-size: 14px;
+}
+
+.item-discount {
+    text-decoration: line-through;
+    color: var(--color-caption);
+}
+
+.item-discount .item-price__text {
+    font-size: 14px;
+    font-family: 'Vazir Medium';
+}
+
+.item-discount .item-price__symbol {
+    font-size: 14px;
+}
+
+.basket-footer {
+    padding: 16px;
+}
+
+.basket-footer__total-price {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    font-family: "Vazir Medium";
+}
+
+.basket-footer__label {}
+
+.basket-footer__price {}
+
+.basket-footer__price .price {}
+
+.basket-footer__price .label {
+    font-size: 14px;
+}
+
+.basket-payment__btn {
+    margin-top: 16px;
+}
+
+.login-btn--mobile {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Search bar */
+
+.mobile-search {
+    display: block;
+    padding-block: 16px;
+}
+
+.mobile-search__input {
+    font: inherit;
+    width: 100%;
+    height: 48px;
+    border: none;
+    outline: none;
+    background-color: var(--color-border);
+    border-radius: 12px;
+    padding: 12px;
+    font-size: 15px;
+    text-align: center;
+}
+
+/* Stop Codding Header Styles */

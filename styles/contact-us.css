@@ -1,0 +1,154 @@
+/* Start Codding Contact Us */
+
+/* ... Codes ... */
+
+.contactus {
+}
+.contactus-wrapper {
+    /* display: grid; */
+    display: block;
+    /* align-items: start; */
+}
+.contactus__content {
+    grid-column: 8 / 1;
+    margin-bottom: 24px;
+}
+.contactus-form__wrapper,
+.contactus__content {
+    background-color: white;
+    box-shadow: 0 0 4px 1px rgba(0, 0, 0, 5%);
+    border-radius: 12px;
+    padding: 16px;
+}
+.contactus__title,
+.contactus-social__title {
+    font-size: 20px;
+    font-family: "Vazir Bold";
+    margin-bottom: 24px;
+}
+.contactus__caption {
+    color: var(--color-caption);
+}
+.contactus__items {
+    margin-top: 48px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+.contactus-item {
+    display: flex;
+    align-items: start;
+    gap: 4px;
+    /* flex-wrap: wrap; */
+}
+.contactus-item__header {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    flex-wrap: nowrap;
+}
+.contactus-item__icon {
+    width: 16px;
+    height: 16px;
+}
+.contactus-item__title {
+    font-family: "Vazir Medium";
+}
+.contactus-item__body {
+    font-size: 15px;
+    font-family: "Vazir Medium";
+    color: var(--color-caption);
+}
+.contactus-item__caption {
+}
+
+.contactus-item:nth-child(2) .contactus-item__caption {
+    direction: ltr;
+    text-align: right;
+    display: block;
+}
+
+.contactus-social__wrapper {
+    margin-top: 48px;
+}
+
+.contactus-social__title {
+}
+
+.contactus-social__medias {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+.contactus-social__media {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+.contactus-social__icon {
+    width: 32px;
+    height: 32px;
+}
+
+/* Contact Us Form */
+
+.contactus-form__wrapper {
+    grid-column: 13 / 8;
+    /* margin-top: 24px; */
+}
+.contactus-form__title {
+    font-size: 18px;
+    font-family: "Vazir Bold";
+    margin-bottom: 16px;
+}
+.contactus-form {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+.form-groups__wrapper {
+    display: flex;
+    gap: 16px;
+    flex-direction: column;
+}
+.contactus-form__group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    width: 100%;
+}
+.contactus-from__label {
+    font-size: 15px;
+    font-family: "Vazir Medium";
+    color: var(--color-caption);
+}
+.contactus-form__input {
+    flex-shrink: 0;
+    width: 100%;
+}
+.contactus-form__btn {
+    border: none;
+    outline: none;
+}
+
+.contactus-form .contactus-form__group textarea {
+    height: 200px;
+    padding-block: 8px;
+    resize: none;
+}
+
+/* Contact Us Map */
+
+.contactus-map {
+    min-height: 500px;
+    height: 100%;
+    margin-top: 48px;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.wm-container {
+    display: none !important;
+}
+
+/* Finish Codding Contact Us */
