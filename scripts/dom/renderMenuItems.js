@@ -13,7 +13,7 @@ export const addMenuItemsToDom = () => {
             `
             <li class="mobile-menu__item">
                                         <!-- link -->
-                                        <a class="mobile-menu__link" href="${item.link || "#"}">
+                                        <a class="mobile-menu__link" href="${item.submenuItems.length !== 0 ? `#` : `/products.html?category=${item.shortName}`}">
                                             <span>${item.title}</span>
                                             ${
                                                 item.submenuItems.length !== 0
